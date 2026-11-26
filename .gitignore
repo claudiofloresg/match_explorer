@@ -12,3 +12,4 @@ docs/index.html
 # Python
 __pycache__/
 *.pyc
+output_reportes/
